@@ -53,6 +53,7 @@ The Upkeep system is an application designed to help homeowners track the mainte
   * We will use the latest version of dotnet
 
 * Prototype
+  * [Prototype link](https://github.com/ssr1656/CS690-UpKeep/wiki/Prototype)
 
 * Prioritization
    <html><head></head><body>
