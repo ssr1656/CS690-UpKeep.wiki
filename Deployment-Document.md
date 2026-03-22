@@ -1,4 +1,4 @@
-Download the executable
+# Download the executable
 
 Go to the latest release:
 
@@ -8,7 +8,7 @@ Download the executable called UpKeepProject.zip
 
 Unzip it in your local
 
-Running the application
+# Running the application
 
 Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 
