@@ -10,7 +10,7 @@ Unzip it in your local
 
 # Running the application
 
-Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 
 Go inside the directory you have unzipped
 
