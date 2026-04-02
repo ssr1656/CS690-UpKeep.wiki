@@ -20,7 +20,7 @@ View all Assets
 
 <img width="377" height="135" alt="Screenshot 2026-03-21 at 6 19 30 PM" src="https://github.com/user-attachments/assets/d3b89faa-5732-416f-944f-083684689ec3" />
 
-### Third option is to View Mainteance History
+### Third option is to View Maintenance History
 
 <img width="331" height="104" alt="Screenshot 2026-03-21 at 6 19 59 PM" src="https://github.com/user-attachments/assets/47a4bace-7942-409f-b328-244ba3e215c2" />
 
