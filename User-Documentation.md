@@ -16,7 +16,7 @@ View all Assets
 <img width="659" height="149" alt="Screenshot 2026-03-21 at 6 18 36 PM" src="https://github.com/user-attachments/assets/43391665-fd5e-47f2-b77c-722cf901c544" />
 
 
-### Second option is to Log Maintenance Event
+### Second option is to Log Maintenance Event and make sure the date is not in future.
 
 <img width="377" height="135" alt="Screenshot 2026-03-21 at 6 19 30 PM" src="https://github.com/user-attachments/assets/d3b89faa-5732-416f-944f-083684689ec3" />
 
