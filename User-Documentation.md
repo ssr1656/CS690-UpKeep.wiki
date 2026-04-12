@@ -25,6 +25,10 @@ View all Assets
 <img width="331" height="104" alt="Screenshot 2026-03-21 at 6 19 59 PM" src="https://github.com/user-attachments/assets/47a4bace-7942-409f-b328-244ba3e215c2" />
 
 After you select an asset
+* It will show the total records for an asset, 
+* Days since last service
+* The frequency 
+* next due date
   
 <img width="485" height="188" alt="Screenshot 2026-03-21 at 6 20 07 PM" src="https://github.com/user-attachments/assets/cff162a4-ea59-4940-a8d0-8b39812df00e" />
 
