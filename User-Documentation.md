@@ -24,20 +24,26 @@
 
 
 
-### Second option is to Log Maintenance Event and make sure the date is not in future.
+2. ### Second option is to Log Maintenance Event and make sure the date is not in future.
 
-<img width="377" height="135" alt="Screenshot 2026-03-21 at 6 19 30 PM" src="https://github.com/user-attachments/assets/d3b89faa-5732-416f-944f-083684689ec3" />
+<img width="443" height="193" alt="Screenshot 2026-04-17 at 3 32 32 PM" src="https://github.com/user-attachments/assets/fed551ba-4dbb-4f97-9d21-865b18aa3a39" />
 
-### Third option is to View Maintenance History
 
-<img width="331" height="104" alt="Screenshot 2026-03-21 at 6 19 59 PM" src="https://github.com/user-attachments/assets/47a4bace-7942-409f-b328-244ba3e215c2" />
+3. ### Third option is to View Maintenance History
+
+<img width="470" height="201" alt="Screenshot 2026-04-17 at 3 32 47 PM" src="https://github.com/user-attachments/assets/55085978-c1d0-495e-b5da-3adff007ede0" />
+
 
 After you select an asset
 * It will show the total records for an asset, 
 * Days since last service
-* The frequency 
+* Frequency 
 * next due date
   
-<img width="485" height="188" alt="Screenshot 2026-03-21 at 6 20 07 PM" src="https://github.com/user-attachments/assets/cff162a4-ea59-4940-a8d0-8b39812df00e" />
+<img width="470" height="201" alt="Screenshot 2026-04-17 at 3 32 47 PM" src="https://github.com/user-attachments/assets/1620d8b0-6ff4-4bec-93bb-bf62a2700add" />
 
+4. ### Manage Recurring Schedules - User can manage recurring schedules for an asset
+<img width="566" height="222" alt="Screenshot 2026-04-17 at 3 33 33 PM" src="https://github.com/user-attachments/assets/2680643e-8326-4350-aeb6-3d31bf3b916b" />
+
+ 
 
