@@ -7,7 +7,7 @@
 
 
 
-1. ### First option is to Manage Home Assets - User can view, add or delete an asset.
+### 1. First option is to Manage Home Assets - User can view, add or delete an asset.
 <img width="337" height="136" alt="Screenshot 2026-03-21 at 6 18 21 PM" src="https://github.com/user-attachments/assets/91a9c0f8-71a5-47c4-9f40-bd53d41ca972" />
 
 1.1 View all Assets
@@ -24,12 +24,12 @@
 
 
 
-2. ### Second option is to Log Maintenance Event and make sure the date is not in future.
+### 2. Second option is to Log Maintenance Event and make sure the date is not in future.
 
 <img width="443" height="193" alt="Screenshot 2026-04-17 at 3 32 32 PM" src="https://github.com/user-attachments/assets/fed551ba-4dbb-4f97-9d21-865b18aa3a39" />
 
 
-3. ### Third option is to View Maintenance History
+### 3. Third option is to View Maintenance History
 
 <img width="470" height="201" alt="Screenshot 2026-04-17 at 3 32 47 PM" src="https://github.com/user-attachments/assets/55085978-c1d0-495e-b5da-3adff007ede0" />
 
@@ -42,7 +42,7 @@ After you select an asset
   
 <img width="470" height="201" alt="Screenshot 2026-04-17 at 3 32 47 PM" src="https://github.com/user-attachments/assets/1620d8b0-6ff4-4bec-93bb-bf62a2700add" />
 
-4. ### Manage Recurring Schedules - User can manage recurring schedules for an asset
+### 4. Manage Recurring Schedules - User can manage recurring schedules for an asset
 <img width="566" height="222" alt="Screenshot 2026-04-17 at 3 33 33 PM" src="https://github.com/user-attachments/assets/2680643e-8326-4350-aeb6-3d31bf3b916b" />
 
  
