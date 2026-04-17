@@ -1,6 +1,5 @@
 # Usage
 ### User will be able to Manage Home Assets, Log Maintenance Event and View Mainteance History. The Dashboard will show red overview items if any.
-<img width="301" height="208" alt="Screenshot 2026-04-02 at 12 18 59 AM" src="https://github.com/user-attachments/assets/c158dd1e-2d56-407a-973a-8281dce475ab" />
 
 <img width="574" height="259" alt="Screenshot 2026-03-21 at 6 18 10 PM" src="https://github.com/user-attachments/assets/756c3665-352d-4040-ad8a-87d550e457e9" />
 
