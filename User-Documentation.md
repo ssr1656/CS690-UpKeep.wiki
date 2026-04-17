@@ -31,9 +31,6 @@
 
 ### 3. Third option is to View Maintenance History
 
-<img width="470" height="201" alt="Screenshot 2026-04-17 at 3 32 47 PM" src="https://github.com/user-attachments/assets/55085978-c1d0-495e-b5da-3adff007ede0" />
-
-
 After you select an asset
 * It will show the total records for an asset, 
 * Days since last service
