@@ -15,9 +15,11 @@
 <img width="659" height="149" alt="Screenshot 2026-03-21 at 6 18 36 PM" src="https://github.com/user-attachments/assets/43391665-fd5e-47f2-b77c-722cf901c544" />
 
 1.2 Add New Asset
+
 <img width="585" height="153" alt="Screenshot 2026-04-17 at 3 21 25 PM" src="https://github.com/user-attachments/assets/9e036727-92be-4b16-a6f5-da6b76f60ad6" />
 
 1.3 Delete Asset
+
 <img width="547" height="182" alt="Screenshot 2026-04-17 at 3 22 03 PM" src="https://github.com/user-attachments/assets/7dd69e17-5f29-4e6f-8cc2-3916d7806af9" />
 
 
